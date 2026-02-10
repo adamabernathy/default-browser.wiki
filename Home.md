@@ -6,14 +6,14 @@ This wiki covers the app's visible features, its hidden Option-key commands, how
 
 ## Pages
 
-- [Installation](Installation.md) -- install from source, uninstall, and prerequisites
-- [Menu Bar Interface](Menu-Bar-Interface.md) -- what you see when you click the icon
-- [Option Key Power Tools](Option-Key-Power-Tools.md) -- hidden commands revealed by holding Option
-- [Settings](Settings.md) -- Run on Startup and Scan for New Browsers
+- [Installation](https://github.com/adamabernathy/browser-selector/wiki/Installation) -- install from source, uninstall, and prerequisites
+- [Menu Bar Interface](https://github.com/adamabernathy/browser-selector/wiki/Menu-Bar-Interface) -- what you see when you click the icon
+- [Option Key Power Tools](https://github.com/adamabernathy/browser-selector/wiki/Option-Key-Power-Tools) -- hidden commands revealed by holding Option
+- [Settings](https://github.com/adamabernathy/browser-selector/wiki/Settings) -- Run on Startup and Scan for New Browsers
 
 ### Dev Stuff
 
-- [Architecture](Architecture.md) -- code structure, frameworks, and build system
-- [Browser Discovery](Browser-Discovery.md) -- how browsers are found, deduplicated, and ordered
-- [Network and VPN Context](Network-and-VPN-Context.md) -- how the app detects VPN, ISP, location, and IP
-- [CI and Releases](CI-and-Releases.md) -- GitHub Actions, signing, and notarization
+- [Architecture](https://github.com/adamabernathy/browser-selector/wiki/Architecture) -- code structure, frameworks, and build system
+- [Browser Discovery](https://github.com/adamabernathy/browser-selector/wiki/Browser-Discovery) -- how browsers are found, deduplicated, and ordered
+- [Network and VPN Context](https://github.com/adamabernathy/browser-selector/wiki/Network-and-VPN-Context) -- how the app detects VPN, ISP, location, and IP
+- [CI and Releases](https://github.com/adamabernathy/browser-selector/wiki/CI-and-Releases) -- GitHub Actions, signing, and notarization
