@@ -12,10 +12,10 @@ If you only have the Command Line Tools (not the full Xcode app), the build will
 Copy and paste this into Terminal:
 
 ```bash
-rm -rf /tmp/browser-selector-install && git clone https://github.com/adamabernathy/browser-selector /tmp/browser-selector-install && /tmp/browser-selector-install/scripts/install.sh && rm -rf /tmp/browser-selector-install
+curl -fsSL https://raw.githubusercontent.com/adamabernathy/browser-selector/main/scripts/install.sh | bash
 ```
 
-This clones the repo to a temp directory, compiles a release build with `swift build`, assembles the `.app` bundle, copies it to `~/Applications/Browser Switch.app`, and deletes the clone.
+This clones the repo to a temp directory, compiles a release build, assembles the `.app` bundle, copies it to `~/Applications/Browser Switch.app`, and deletes the clone automatically. The script also works if run directly from a local checkout (`./scripts/install.sh`), in which case it skips the clone and builds from the working tree.
 
 The app installs to `~/Applications` (per-user), not `/Applications` (system-wide), so no `sudo` is needed.
 
